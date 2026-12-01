@@ -8,9 +8,9 @@ public class preIncremento {
 
             System.out.println(i);
             i++;
-            
+
         }
-        while (j >=0) {
+        while (j >= 0) {
             System.out.println(j);
             --j;
         }
